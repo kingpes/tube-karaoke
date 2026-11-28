@@ -5,47 +5,42 @@
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var root = document.documentElement;
 
-  /* ---------- Language (vi / en) ---------- */
-  var I18N = window.TK_I18N || {};
-  // The HTML is written in Vietnamese: keep it as the "vi" dictionary.
-  if (!I18N.vi) {
-    I18N.vi = {};
-    document.querySelectorAll("[data-i18n]").forEach(function (el) { I18N.vi[el.getAttribute("data-i18n")] = el.innerHTML; });
-    if (I18N.en) I18N.vi["meta.title"] = document.title;
-  }
+  /* ---------- Language toggle (vi / en) — only pages with a .lang-btn (support.html).
+     Landing pages are static per language (/, /en/, /ja/…) and must keep their own <html lang>. ---------- */
   function store(key, value) {
     try {
       if (value === undefined) return localStorage.getItem(key);
       localStorage.setItem(key, value);
     } catch (e) { return null; }
   }
-  function initialLang() {
-    var q = new URLSearchParams(location.search).get("lang");
-    if (q === "vi" || q === "en") return q;
-    var saved = store("tk-lang");
-    if (saved === "vi" || saved === "en") return saved;
-    return (navigator.language || "vi").toLowerCase().indexOf("vi") === 0 ? "vi" : "en";
-  }
-  function applyLang(lang) {
-    root.lang = lang;
-    var dict = I18N[lang];
-    if (dict) {
-      document.querySelectorAll("[data-i18n]").forEach(function (el) {
-        var v = dict[el.getAttribute("data-i18n")];
-        if (v != null) el.innerHTML = v;
+  if (document.querySelector(".lang-btn")) {
+    var initialLang = function () {
+      var q = new URLSearchParams(location.search).get("lang");
+      if (q === "vi" || q === "en") return q;
+      var saved = store("tk-lang");
+      if (saved === "vi" || saved === "en") return saved;
+      return (navigator.language || "vi").toLowerCase().indexOf("vi") === 0 ? "vi" : "en";
+    };
+    var applyLang = function (lang) {
+      root.lang = lang;
+      document.querySelectorAll("[data-title-" + lang + "]").forEach(function (el) {
+        document.title = el.getAttribute("data-title-" + lang);
       });
-      if (dict["meta.title"]) document.title = dict["meta.title"];
-    }
-    document.querySelectorAll("[data-title-" + lang + "]").forEach(function (el) {
-      document.title = el.getAttribute("data-title-" + lang);
+      document.querySelectorAll(".lang-btn").forEach(function (b) { b.textContent = lang === "vi" ? "EN" : "VI"; });
+      store("tk-lang", lang);
+    };
+    applyLang(initialLang());
+    document.querySelectorAll(".lang-btn").forEach(function (b) {
+      b.addEventListener("click", function () { applyLang(root.lang === "vi" ? "en" : "vi"); });
     });
-    document.querySelectorAll(".lang-btn").forEach(function (b) { b.textContent = lang === "vi" ? "EN" : "VI"; });
-    store("tk-lang", lang);
   }
-  applyLang(initialLang());
-  document.querySelectorAll(".lang-btn").forEach(function (b) {
-    b.addEventListener("click", function () { applyLang(root.lang === "vi" ? "en" : "vi"); });
-  });
+
+  /* ---------- Language menu on landing pages: close on outside click / Escape ---------- */
+  var langMenu = document.querySelector(".lang-menu");
+  if (langMenu) {
+    document.addEventListener("click", function (e) { if (!langMenu.contains(e.target)) langMenu.removeAttribute("open"); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") langMenu.removeAttribute("open"); });
+  }
 
   /* ---------- Nav + scroll progress ---------- */
   var nav = document.querySelector(".nav");

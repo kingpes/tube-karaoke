@@ -8,6 +8,9 @@
  * Values written in the HTML are only a fallback for browsers without JavaScript.
  */
 window.TK_CONFIG = {
+  /** Public address of the website, ending with "/". Used for SEO (canonical, hreflang, sitemap) by build.py. */
+  siteUrl: "https://kingpesvn.github.io/tube-karaoke-web/",
+
   /** Contact email shown on Privacy, Terms and Support. */
   supportEmail: "support@example.com",
 

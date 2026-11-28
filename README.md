@@ -9,7 +9,7 @@ Plain HTML/CSS/JS, no build step. Hosted on GitHub Pages (branch `main`, folder 
 
 ## Config
 
-Support email, Google Play link and App Store link live in **`assets/js/config.js`** (`window.TK_CONFIG`).
+Support email, Google Play link and App Store link live in **`config.js`** (project root) (`window.TK_CONFIG`).
 Change them there only; every page picks them up through `data-config-href`, `data-config-text` and `data-config-email`.
 
 Preview locally: `python3 -m http.server` then open http://localhost:8000

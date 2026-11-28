@@ -152,7 +152,7 @@ html[lang="vi"] span[data-lang="vi"],html[lang="en"] span[data-lang="en"]{displa
       <p>Chúng tôi có thể cập nhật chính sách này khi ứng dụng thay đổi. Phiên bản mới sẽ được đăng tại trang này kèm ngày hiệu lực. Nếu thay đổi quan trọng, chúng tôi sẽ thông báo trong ứng dụng.</p>
 
       <h2 id="vi-11">11. Liên hệ</h2>
-      <p>Nếu có câu hỏi về chính sách này, vui lòng gửi email tới <a class="support-email" href="mailto:support@example.com">support@example.com</a> hoặc xem trang <a href="support.html">Hỗ trợ</a>.</p>
+      <p>Nếu có câu hỏi về chính sách này, vui lòng gửi email tới <a class="support-email" data-config-email href="mailto:support@example.com">support@example.com</a> hoặc xem trang <a href="support.html">Hỗ trợ</a>.</p>
     
   </article>
   <article data-lang="en" lang="en">
@@ -247,7 +247,7 @@ html[lang="vi"] span[data-lang="vi"],html[lang="en"] span[data-lang="en"]{displa
       <p>We may update this policy when the app changes. The new version will be posted on this page with its effective date. For significant changes we will let you know in the app.</p>
 
       <h2 id="en-11">11. Contact</h2>
-      <p>If you have questions about this policy, email <a class="support-email" href="mailto:support@example.com">support@example.com</a> or visit the <a href="support.html">Support</a> page.</p>
+      <p>If you have questions about this policy, email <a class="support-email" data-config-email href="mailto:support@example.com">support@example.com</a> or visit the <a href="support.html">Support</a> page.</p>
     
   </article>
 </main>
@@ -264,6 +264,7 @@ html[lang="vi"] span[data-lang="vi"],html[lang="en"] span[data-lang="en"]{displa
     <p>© <span data-year>2026</span> Tube Karaoke</p>
   </div>
 </footer>
+<script src="assets/js/config.js"></script>
 <script>
 (function(){
   var q=new URLSearchParams(location.search),r=document.documentElement,l=q.get("lang");

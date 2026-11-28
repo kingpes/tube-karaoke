@@ -87,7 +87,7 @@ html[lang="vi"] span[data-lang="vi"],html[lang="en"] span[data-lang="en"]{displa
       <h2>9. Luật áp dụng</h2>
       <p>Các điều khoản này được điều chỉnh bởi pháp luật Việt Nam, không ảnh hưởng tới các quyền bắt buộc dành cho người tiêu dùng tại nơi bạn sinh sống.</p>
       <h2>10. Liên hệ</h2>
-      <p>Mọi thắc mắc, vui lòng gửi email tới <a class="support-email" href="mailto:support@example.com">support@example.com</a>.</p>
+      <p>Mọi thắc mắc, vui lòng gửi email tới <a class="support-email" data-config-email href="mailto:support@example.com">support@example.com</a>.</p>
     
   </article>
   <article data-lang="en" lang="en">
@@ -117,7 +117,7 @@ html[lang="vi"] span[data-lang="vi"],html[lang="en"] span[data-lang="en"]{displa
       <h2>9. Governing law</h2>
       <p>These terms are governed by the laws of Vietnam, without affecting mandatory consumer rights where you live.</p>
       <h2>10. Contact</h2>
-      <p>For any questions, email <a class="support-email" href="mailto:support@example.com">support@example.com</a>.</p>
+      <p>For any questions, email <a class="support-email" data-config-email href="mailto:support@example.com">support@example.com</a>.</p>
     
   </article>
 </main>
@@ -134,6 +134,7 @@ html[lang="vi"] span[data-lang="vi"],html[lang="en"] span[data-lang="en"]{displa
     <p>© <span data-year>2026</span> Tube Karaoke</p>
   </div>
 </footer>
+<script src="assets/js/config.js"></script>
 <script>
 (function(){
   var q=new URLSearchParams(location.search),r=document.documentElement,l=q.get("lang");

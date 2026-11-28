@@ -6,6 +6,8 @@ window.TK_I18N = {
     "nav.how": "How it works",
     "nav.privacy": "Privacy",
     "nav.faq": "FAQ",
+    "nav.cta": "Free on Android &amp; iOS",
+    "nav.ctaShort": "Get it free",
     "hero.badge": "Free on Android &amp; iOS",
     "hero.t1": "Grab the mic,",
     "hero.t2": "sing it loud!",
@@ -53,7 +55,6 @@ window.TK_I18N = {
     "c.d": "Get Tube Karaoke free for Android and iOS today.",
     "ft.privacy": "Privacy Policy",
     "ft.terms": "Terms of Use",
-    "ft.support": "Support",
-    "ft.disclaimer": "Tube Karaoke is an independent app and is not affiliated with, sponsored or endorsed by YouTube or Google LLC. YouTube is a trademark of Google LLC. Videos are played with the official YouTube player and belong to their respective owners. Google Play and the Google Play logo are trademarks of Google LLC. Apple and the Apple logo are trademarks of Apple Inc.; App Store is a service mark of Apple Inc. Android is a trademark of Google LLC."
+    "ft.support": "Support"
   }
 };

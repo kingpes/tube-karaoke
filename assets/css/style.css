@@ -389,3 +389,14 @@ html[lang="vi"] [data-lang-inline="vi"], html[lang="en"] [data-lang-inline="en"]
 
 .home-btn { text-decoration: none; display: inline-block; }
 @media (max-width: 480px) { .hero-visual { max-width: 220px; } }
+
+/* Store badges (official artwork from Google and Apple — keep as provided, same height) */
+.stores { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.store { display: inline-block; border-radius: 10px; transition: transform .3s var(--ease), filter .3s; }
+.store img { height: 52px; width: auto; display: block; }
+.store img[data-lang-inline] { display: none; }
+html[lang="vi"] .store img[data-lang-inline="vi"], html[lang="en"] .store img[data-lang-inline="en"] { display: block; }
+.store:hover { transform: translateY(-3px); filter: drop-shadow(0 10px 24px rgba(255, 42, 45, .35)); }
+.cta .stores { justify-content: center; }
+@media (max-width: 960px) { .hero .stores { justify-content: center; } }
+@media (max-width: 400px) { .store img { height: 44px; } }

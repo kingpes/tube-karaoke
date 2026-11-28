@@ -71,7 +71,8 @@
     "ft.privacy": "Tietosuojakäytäntö (englanniksi)",
     "ft.terms": "Käyttöehdot (englanniksi)",
     "ft.support": "Tuki (englanniksi)",
-    "play.alt": "Lataa Google Playsta"
+    "play.alt": "Lataa Google Playsta",
+    "ft.home": "Etusivu"
   },
   "sv": {
     "meta.title": "Tube Karaoke — Gratis karaokeapp för Android och iOS",
@@ -145,7 +146,8 @@
     "ft.privacy": "Integritetspolicy (på engelska)",
     "ft.terms": "Användarvillkor (på engelska)",
     "ft.support": "Support (på engelska)",
-    "play.alt": "Ladda ned på Google Play"
+    "play.alt": "Ladda ned på Google Play",
+    "ft.home": "Startsida"
   },
   "nb": {
     "meta.title": "Tube Karaoke — Gratis karaokeapp for Android og iOS",
@@ -219,7 +221,8 @@
     "ft.privacy": "Personvernerklæring (på engelsk)",
     "ft.terms": "Vilkår for bruk (på engelsk)",
     "ft.support": "Støtte (på engelsk)",
-    "play.alt": "Tilgjengelig på Google Play"
+    "play.alt": "Tilgjengelig på Google Play",
+    "ft.home": "Hjem"
   },
   "da": {
     "meta.title": "Tube Karaoke — Gratis karaoke-app til Android og iOS",
@@ -293,7 +296,8 @@
     "ft.privacy": "Privatlivspolitik (på engelsk)",
     "ft.terms": "Vilkår for brug (på engelsk)",
     "ft.support": "Support (på engelsk)",
-    "play.alt": "Nu på Google Play"
+    "play.alt": "Nu på Google Play",
+    "ft.home": "Forside"
   },
   "de": {
     "meta.title": "Tube Karaoke — Kostenlose Karaoke-App für Android & iOS",
@@ -367,7 +371,8 @@
     "ft.privacy": "Datenschutzerklärung (Englisch)",
     "ft.terms": "Nutzungsbedingungen (Englisch)",
     "ft.support": "Support (Englisch)",
-    "play.alt": "Jetzt bei Google Play"
+    "play.alt": "Jetzt bei Google Play",
+    "ft.home": "Startseite"
   },
   "nl": {
     "meta.title": "Tube Karaoke — Gratis karaoke-app voor Android en iOS",
@@ -441,7 +446,8 @@
     "ft.privacy": "Privacybeleid (Engels)",
     "ft.terms": "Gebruiksvoorwaarden (Engels)",
     "ft.support": "Ondersteuning (Engels)",
-    "play.alt": "Ontdek het op Google Play"
+    "play.alt": "Ontdek het op Google Play",
+    "ft.home": "Home"
   },
   "pl": {
     "meta.title": "Tube Karaoke — Darmowa aplikacja karaoke na Androida i iOS",
@@ -515,7 +521,8 @@
     "ft.privacy": "Polityka prywatności (po angielsku)",
     "ft.terms": "Warunki korzystania (po angielsku)",
     "ft.support": "Pomoc (po angielsku)",
-    "play.alt": "Pobierz z Google Play"
+    "play.alt": "Pobierz z Google Play",
+    "ft.home": "Strona główna"
   },
   "ru": {
     "meta.title": "Tube Karaoke — бесплатное караоке для Android и iOS",
@@ -589,7 +596,8 @@
     "ft.privacy": "Политика конфиденциальности (на английском)",
     "ft.terms": "Условия использования (на английском)",
     "ft.support": "Поддержка (на английском)",
-    "play.alt": "Доступно в Google Play"
+    "play.alt": "Доступно в Google Play",
+    "ft.home": "Главная"
   },
   "uk": {
     "meta.title": "Tube Karaoke — безкоштовне караоке для Android та iOS",
@@ -663,6 +671,7 @@
     "ft.privacy": "Політика конфіденційності (англійською)",
     "ft.terms": "Умови використання (англійською)",
     "ft.support": "Підтримка (англійською)",
-    "play.alt": "Завантажити з Google Play"
+    "play.alt": "Завантажити з Google Play",
+    "ft.home": "Головна"
   }
 }

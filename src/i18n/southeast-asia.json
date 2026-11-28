@@ -71,7 +71,8 @@
     "ft.privacy": "นโยบายความเป็นส่วนตัว (ภาษาอังกฤษ)",
     "ft.terms": "ข้อกำหนดการใช้งาน (ภาษาอังกฤษ)",
     "ft.support": "ช่วยเหลือ (ภาษาอังกฤษ)",
-    "play.alt": "ดาวน์โหลดบน Google Play"
+    "play.alt": "ดาวน์โหลดบน Google Play",
+    "ft.home": "หน้าแรก"
   },
   "id": {
     "meta.title": "Tube Karaoke — Aplikasi karaoke gratis untuk Android & iOS",
@@ -145,7 +146,8 @@
     "ft.privacy": "Kebijakan Privasi (Inggris)",
     "ft.terms": "Ketentuan Penggunaan (Inggris)",
     "ft.support": "Bantuan (Inggris)",
-    "play.alt": "Temukan di Google Play"
+    "play.alt": "Temukan di Google Play",
+    "ft.home": "Beranda"
   },
   "ms": {
     "meta.title": "Tube Karaoke — Aplikasi karaoke percuma untuk Android & iOS",
@@ -219,7 +221,8 @@
     "ft.privacy": "Dasar Privasi (Inggeris)",
     "ft.terms": "Terma Penggunaan (Inggeris)",
     "ft.support": "Sokongan (Inggeris)",
-    "play.alt": "Dapatkannya di Google Play"
+    "play.alt": "Dapatkannya di Google Play",
+    "ft.home": "Laman utama"
   },
   "fil": {
     "meta.title": "Tube Karaoke — Libreng videoke app para sa Android at iOS",
@@ -293,7 +296,8 @@
     "ft.privacy": "Patakaran sa Privacy (Ingles)",
     "ft.terms": "Mga Tuntunin ng Paggamit (Ingles)",
     "ft.support": "Suporta (Ingles)",
-    "play.alt": "Kunin ito sa Google Play"
+    "play.alt": "Kunin ito sa Google Play",
+    "ft.home": "Home"
   },
   "km": {
     "meta.title": "Tube Karaoke — កម្មវិធីខារ៉ាអូខេឥតគិតថ្លៃ Android និង iOS",
@@ -367,7 +371,8 @@
     "ft.privacy": "គោលការណ៍ឯកជនភាព (ភាសាអង់គ្លេស)",
     "ft.terms": "លក្ខខណ្ឌប្រើប្រាស់ (ភាសាអង់គ្លេស)",
     "ft.support": "ជំនួយ (ភាសាអង់គ្លេស)",
-    "play.alt": "ទាញយកពី Google Play"
+    "play.alt": "ទាញយកពី Google Play",
+    "ft.home": "ទំព័រដើម"
   },
   "lo": {
     "meta.title": "Tube Karaoke — ແອັບຮ້ອງຄາລາໂອເກະຟຣີ ສຳລັບ Android ແລະ iOS",
@@ -441,7 +446,8 @@
     "ft.privacy": "ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ (ພາສາອັງກິດ)",
     "ft.terms": "ຂໍ້ກຳນົດການນຳໃຊ້ (ພາສາອັງກິດ)",
     "ft.support": "ຊ່ວຍເຫຼືອ (ພາສາອັງກິດ)",
-    "play.alt": "ດາວໂຫຼດຈາກ Google Play"
+    "play.alt": "ດາວໂຫຼດຈາກ Google Play",
+    "ft.home": "ໜ້າຫຼັກ"
   },
   "my": {
     "meta.title": "Tube Karaoke — Android နှင့် iOS အတွက် အခမဲ့ ကာရာအိုကေ",
@@ -515,6 +521,7 @@
     "ft.privacy": "ကိုယ်ရေးလုံခြုံမှု မူဝါဒ (အင်္ဂလိပ်)",
     "ft.terms": "အသုံးပြုမှု စည်းမျဉ်းများ (အင်္ဂလိပ်)",
     "ft.support": "အကူအညီ (အင်္ဂလိပ်)",
-    "play.alt": "Google Play တွင် ရယူပါ"
+    "play.alt": "Google Play တွင် ရယူပါ",
+    "ft.home": "ပင်မစာမျက်နှာ"
   }
 }

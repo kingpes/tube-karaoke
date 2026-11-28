@@ -71,7 +71,8 @@
     "ft.privacy": "Chính sách quyền riêng tư",
     "ft.terms": "Điều khoản sử dụng",
     "ft.support": "Hỗ trợ",
-    "play.alt": "Tải trên Google Play"
+    "play.alt": "Tải trên Google Play",
+    "ft.home": "Trang chủ"
   },
   "en": {
     "meta.title": "Tube Karaoke — Free karaoke app for Android & iOS",
@@ -145,6 +146,7 @@
     "ft.privacy": "Privacy Policy",
     "ft.terms": "Terms of Use",
     "ft.support": "Support",
-    "play.alt": "Get it on Google Play"
+    "play.alt": "Get it on Google Play",
+    "ft.home": "Home"
   }
 }

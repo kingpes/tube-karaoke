@@ -316,8 +316,8 @@ section { position: relative; }
 .cta .btn:hover { transform: translateY(-3px) scale(1.03); }
 
 /* ---------- Footer ---------- */
-footer { border-top: 1px solid var(--card-border); padding: 48px 0 36px; margin-top: 110px; color: var(--muted); font-size: 14px; }
-.footer-grid { display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; align-items: flex-start; }
+footer { border-top: 1px solid var(--card-border); padding: 40px 0 28px; margin-top: 110px; color: var(--muted); font-size: 14px; }
+.footer-grid { display: flex; justify-content: space-between; gap: 20px 30px; flex-wrap: wrap; align-items: center; }
 .footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
 .footer-links a { text-decoration: none; transition: color .25s; }
 .footer-links a:hover { color: var(--text); }
@@ -475,3 +475,13 @@ h1, h2, h3, .lead { overflow-wrap: anywhere; hyphens: auto; }
 :lang(ja) h1, :lang(ja) h2, :lang(zh) h1, :lang(zh) h2 { overflow-wrap: normal; line-break: strict; }
 :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 { word-break: keep-all; overflow-wrap: normal; }
 h1 .line > span, .section-head h2 { text-wrap: balance; }
+
+/* Footer bottom row: copyright */
+.footer-bottom {
+  margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--card-border);
+  text-align: center; font-size: 13px; letter-spacing: .3px; color: var(--muted); opacity: .8;
+}
+@media (max-width: 760px) {
+  .footer-grid { flex-direction: column; text-align: center; }
+  .footer-links { justify-content: center; gap: 12px 20px; }
+}

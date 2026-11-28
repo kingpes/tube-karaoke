@@ -1,42 +1,67 @@
 <!doctype html>
-<html lang="vi">
+<html lang="vi" data-title-vi="Điều khoản sử dụng — Tube Karaoke" data-title-en="Terms of Use — Tube Karaoke">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Điều khoản sử dụng — Tube Karaoke</title>
-  <meta name="description" content="Điều khoản sử dụng ứng dụng Tube Karaoke. Terms of Use of the Tube Karaoke app.">
-  <meta name="theme-color" content="#080505">
-  <link rel="icon" type="image/png" href="assets/img/favicon.png">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Điều khoản sử dụng — Tube Karaoke</title>
+<meta name="description" content="Điều khoản sử dụng ứng dụng Tube Karaoke. Terms of Use of the Tube Karaoke app.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0808" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<!-- Standalone page: no external fonts, scripts or trackers. Also opened from inside the app (?embed=1&lang=vi|en). -->
+<style>
+:root{--red:#d92b2e;--bg:#fff;--surface:#f6f3f3;--border:#e6dfdf;--text:#1b1414;--muted:#6b5f5f;--link:#c4161b;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--red:#ff4a4d;--bg:#0c0808;--surface:#181111;--border:#2c2121;--text:#f4ecec;--muted:#b3a5a5;--link:#ff8a8a}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:16px;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.wrap{width:min(780px,100% - 32px);margin-inline:auto}
+header.top{border-bottom:1px solid var(--border);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);z-index:2}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:inherit}
+.brand img{width:30px;height:30px;border-radius:7px}
+.langs{display:flex;border:1px solid var(--border);border-radius:999px;overflow:hidden}
+.langs a{padding:4px 12px;font-size:13px;font-weight:700;text-decoration:none;color:var(--muted)}
+.langs a[aria-current="true"]{background:var(--red);color:#fff}
+.title{padding:36px 0 8px}
+.title h1{font-size:clamp(28px,6vw,38px);line-height:1.2;letter-spacing:-.5px}
+.title p{color:var(--muted);margin-top:6px;font-size:15px}
+main{padding-bottom:40px}
+.toc{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px 22px;margin:24px 0 8px}
+.toc b{display:block;margin-bottom:6px}
+.toc ol{padding-left:20px;columns:2;column-gap:28px;color:var(--muted);font-size:15px}
+.toc a{color:inherit;text-decoration:none}
+h2{font-size:21px;margin:34px 0 10px;scroll-margin-top:76px}
+h3{font-size:17px;margin:20px 0 6px}
+p+p{margin-top:10px}
+ul{padding-left:22px;margin:8px 0;display:grid;gap:5px}
+a{color:var(--link)}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:var(--surface)}
+.note{padding:14px 18px;border-left:3px solid var(--red);background:var(--surface);border-radius:0 10px 10px 0;margin:16px 0}
+footer{border-top:1px solid var(--border);padding:22px 0 30px;color:var(--muted);font-size:13px}
+footer nav{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:10px}
+footer a{color:inherit}
+[data-lang]{display:none}
+html[lang="vi"] [data-lang="vi"],html[lang="en"] [data-lang="en"]{display:block}
+html[lang="vi"] span[data-lang="vi"],html[lang="en"] span[data-lang="en"]{display:inline}
+.embed .top .brand{pointer-events:none}
+.embed footer nav{display:none}
+@media (max-width:560px){.toc ol{columns:1}table{font-size:14px}th,td{padding:8px}}
+</style>
 </head>
 <body>
-  <span hidden data-title-vi="Điều khoản sử dụng — Tube Karaoke" data-title-en="Terms of Use — Tube Karaoke"></span>
-  <div class="progress" aria-hidden="true"></div>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="./"><img src="assets/img/icon-512.png" alt="" width="36" height="36"> Tube Karaoke</a>
-      <div class="nav-actions">
-        <a class="home-btn" href="./"><span data-lang-inline="vi">← Trang chủ</span><span data-lang-inline="en">← Home</span></a>
-        <button class="lang-btn" type="button" aria-label="Language">EN</button>
-      </div>
-    </div>
-  </header>
-
-  <section class="legal-hero">
-    <div class="hero-bg" aria-hidden="true"></div>
-    <div class="bokeh" aria-hidden="true"></div>
-    <div class="container">
-      <div data-lang-block="vi"><h1 class="fade-up">Điều khoản sử dụng</h1><p class="fade-up d1">Có hiệu lực từ ngày 28/11/2026</p></div>
-      <div data-lang-block="en"><h1 class="fade-up">Terms of Use</h1><p class="fade-up d1">Effective November 28, 2026</p></div>
-    </div>
-  </section>
-
-  <main class="container">
-    <article class="legal" data-lang-block="vi">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/icon-512.png" alt="" width="30" height="30">Tube Karaoke</a>
+    <nav class="langs" aria-label="Language"><a href="?lang=vi" data-set="vi" lang="vi">VI</a><a href="?lang=en" data-set="en" lang="en">EN</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <article data-lang="vi" lang="vi">
+    <div class="title"><h1>Điều khoản sử dụng</h1><p>Có hiệu lực từ ngày 28/11/2026</p></div>
       <p>Bằng việc tải xuống hoặc sử dụng ứng dụng <b>Tube Karaoke</b>, bạn đồng ý với các điều khoản sau. Nếu không đồng ý, vui lòng không sử dụng ứng dụng.</p>
       <h2>1. Giấy phép sử dụng</h2>
       <p>Chúng tôi cấp cho bạn quyền sử dụng ứng dụng cho mục đích cá nhân, phi thương mại, trên thiết bị Apple bạn sở hữu hoặc kiểm soát, theo <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Thoả thuận cấp phép người dùng cuối tiêu chuẩn của Apple</a>.</p>
@@ -63,8 +88,10 @@
       <p>Các điều khoản này được điều chỉnh bởi pháp luật Việt Nam, không ảnh hưởng tới các quyền bắt buộc dành cho người tiêu dùng tại nơi bạn sinh sống.</p>
       <h2>10. Liên hệ</h2>
       <p>Mọi thắc mắc, vui lòng gửi email tới <a class="support-email" href="mailto:support@example.com">support@example.com</a>.</p>
-    </article>
-    <article class="legal" data-lang-block="en">
+    
+  </article>
+  <article data-lang="en" lang="en">
+    <div class="title"><h1>Terms of Use</h1><p>Effective November 28, 2026</p></div>
       <p>By downloading or using the <b>Tube Karaoke</b> app you agree to these terms. If you do not agree, please do not use the app.</p>
       <h2>1. License</h2>
       <p>We grant you a personal, non-commercial license to use the app on Apple devices you own or control, under <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple’s Standard Licensed Application End User License Agreement</a>.</p>
@@ -91,24 +118,37 @@
       <p>These terms are governed by the laws of Vietnam, without affecting mandatory consumer rights where you live.</p>
       <h2>10. Contact</h2>
       <p>For any questions, email <a class="support-email" href="mailto:support@example.com">support@example.com</a>.</p>
-    </article>
-  </main>
-
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <a class="brand" href="./"><img src="assets/img/icon-512.png" alt="" width="36" height="36"> Tube Karaoke</a>
-        <div class="footer-links">
-          <a href="privacy.html"><span data-lang-inline="vi">Chính sách quyền riêng tư</span><span data-lang-inline="en">Privacy Policy</span></a>
-          <a href="terms.html"><span data-lang-inline="vi">Điều khoản sử dụng</span><span data-lang-inline="en">Terms of Use</span></a>
-          <a href="support.html"><span data-lang-inline="vi">Hỗ trợ</span><span data-lang-inline="en">Support</span></a>
-        </div>
-      </div>
-      <p class="disclaimer" data-lang-block="vi">Tube Karaoke là ứng dụng độc lập, không liên kết, không được tài trợ hay xác nhận bởi YouTube hoặc Google LLC. YouTube là nhãn hiệu của Google LLC.</p>
-      <p class="disclaimer" data-lang-block="en">Tube Karaoke is an independent app and is not affiliated with, sponsored or endorsed by YouTube or Google LLC. YouTube is a trademark of Google LLC.</p>
-      <p class="disclaimer">© <span data-year>2026</span> Tube Karaoke.</p>
-    </div>
-  </footer>
-  <script src="assets/js/main.js"></script>
+    
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <nav>
+      <a href="./"><span data-lang="vi">Trang chủ</span><span data-lang="en">Home</span></a>
+      <a href="privacy.html"><span data-lang="vi">Chính sách quyền riêng tư</span><span data-lang="en">Privacy Policy</span></a>
+      <a href="terms.html"><span data-lang="vi">Điều khoản sử dụng</span><span data-lang="en">Terms of Use</span></a>
+      <a href="support.html"><span data-lang="vi">Hỗ trợ</span><span data-lang="en">Support</span></a>
+    </nav>
+    <p data-lang="vi">Tube Karaoke là ứng dụng độc lập, không liên kết, không được tài trợ hay xác nhận bởi YouTube hoặc Google LLC. YouTube là nhãn hiệu của Google LLC.</p>
+    <p data-lang="en">Tube Karaoke is an independent app and is not affiliated with, sponsored or endorsed by YouTube or Google LLC. YouTube is a trademark of Google LLC.</p>
+    <p>© <span data-year>2026</span> Tube Karaoke</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search),r=document.documentElement,l=q.get("lang");
+  if(l!=="vi"&&l!=="en"){try{l=localStorage.getItem("tk-lang")}catch(e){}}
+  if(l!=="vi"&&l!=="en"){l=(navigator.language||"vi").toLowerCase().indexOf("vi")===0?"vi":"en"}
+  // ?embed=1 : opened from inside the app (no links back to the website)
+  if(q.get("embed")==="1")r.classList.add("embed");
+  function set(x){r.lang=x;document.title=r.getAttribute("data-title-"+x);
+    document.querySelectorAll(".langs a").forEach(function(a){a.setAttribute("aria-current",a.getAttribute("data-set")===x)});
+    try{localStorage.setItem("tk-lang",x)}catch(e){}}
+  set(l);
+  document.querySelectorAll(".langs a").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var x=a.getAttribute("data-set");set(x);
+    var u=new URL(location.href);u.searchParams.set("lang",x);history.replaceState(null,"",u)})});
+  var y=document.querySelector("[data-year]");if(y)y.textContent=new Date().getFullYear();
+})();
+</script>
 </body>
 </html>

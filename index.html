@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tube Karaoke — Hát karaoke mọi lúc, mọi nơi</title>
+  <meta name="description" content="Tube Karaoke biến iPhone, iPad thành dàn karaoke: tìm bài bằng giọng nói, gợi ý bài theo bài đang hát, danh sách phát linh hoạt. Miễn phí, không cần tài khoản.">
+  <meta name="theme-color" content="#080505">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tube Karaoke — Hát karaoke mọi lúc, mọi nơi">
+  <meta property="og:description" content="Tìm bài bằng giọng nói, gợi ý thông minh, danh sách phát linh hoạt. Miễn phí, không cần tài khoản.">
+  <meta property="og:image" content="assets/img/background.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="./"><img src="assets/img/icon-512.png" alt="" width="36" height="36"> Tube Karaoke</a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#features" data-i18n="nav.features">Tính năng</a></li>
+          <li><a href="#how" data-i18n="nav.how">Cách dùng</a></li>
+          <li><a href="#privacy" data-i18n="nav.privacy">Quyền riêng tư</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">Hỏi đáp</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-btn" type="button" aria-label="Language">EN</button>
+        <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="bokeh" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow fade-up"><span class="dot"></span><span data-i18n="hero.badge">Miễn phí cho iPhone &amp; iPad</span></span>
+          <h1>
+            <span class="line"><span data-i18n="hero.t1">Cầm mic lên,</span></span>
+            <span class="line"><span class="gradient-text" data-i18n="hero.t2">hát thật to!</span></span>
+          </h1>
+          <p class="lead fade-up d2" data-i18n="hero.lead">Tube Karaoke biến chiếc iPhone, iPad của bạn thành dàn karaoke: nói tên bài để tìm, xếp hàng bài hát cho cả nhóm và luôn có gợi ý bài tiếp theo.</p>
+          <div class="hero-cta fade-up d3">
+            <a class="btn btn-primary" href="#download">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
+              <span data-i18n="hero.cta">Tải ứng dụng</span>
+            </a>
+            <a class="btn btn-ghost" href="#features" data-i18n="hero.more">Khám phá tính năng</a>
+          </div>
+          <div class="hero-meta fade-up d4">
+            <span data-i18n="hero.m1"><b>0</b> tài khoản cần tạo</span>
+            <span data-i18n="hero.m2"><b>🎤</b> Tìm bằng giọng nói</span>
+            <span data-i18n="hero.m3"><b>VI · EN</b> Hai ngôn ngữ</span>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <span class="ring"></span><span class="ring"></span><span class="ring"></span>
+          <img class="app-icon" src="assets/img/icon-512.png" alt="" width="512" height="512">
+          <div class="notes"></div>
+          <div class="eq" data-bars="11"></div>
+        </div>
+      </div>
+      <span class="scroll-hint" aria-hidden="true"></span>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span data-i18n="mq.1">Hát ngay</span><span data-i18n="mq.2">Hát tiếp theo</span><span data-i18n="mq.3">Tìm bằng giọng nói</span><span data-i18n="mq.4">Gợi ý cho bạn</span><span data-i18n="mq.5">Chỉ karaoke</span><span data-i18n="mq.6">Thịnh hành theo quốc gia</span>
+        <span data-i18n="mq.1">Hát ngay</span><span data-i18n="mq.2">Hát tiếp theo</span><span data-i18n="mq.3">Tìm bằng giọng nói</span><span data-i18n="mq.4">Gợi ý cho bạn</span><span data-i18n="mq.5">Chỉ karaoke</span><span data-i18n="mq.6">Thịnh hành theo quốc gia</span>
+      </div>
+    </div>
+
+    <!-- ================= FEATURES ================= -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="f.kicker">Tính năng</p>
+          <h2 data-i18n="f.title">Mọi thứ cho một buổi karaoke trọn vẹn</h2>
+          <p data-i18n="f.sub">Đơn giản như bật TV, vui như ở phòng hát — ngay trên thiết bị bạn đang cầm.</p>
+        </div>
+        <div class="features">
+          <article class="feature reveal" style="--delay:.0s">
+            <div class="feature-icon">🎤</div>
+            <h3 data-i18n="f1.t">Tìm bằng giọng nói</h3>
+            <p data-i18n="f1.d">Chỉ cần nói tên bài hát hoặc ca sĩ. Không phải gõ phím khi đang cầm mic.</p>
+          </article>
+          <article class="feature reveal" style="--delay:.1s">
+            <div class="feature-icon">✨</div>
+            <h3 data-i18n="f2.t">Gợi ý cho bạn</h3>
+            <p data-i18n="f2.d">Gợi ý thay đổi theo bài bạn đang hát. Khi chưa phát bài nào, bạn thấy các bài đang thịnh hành ở quốc gia của mình.</p>
+          </article>
+          <article class="feature reveal" style="--delay:.2s">
+            <div class="feature-icon">📋</div>
+            <h3 data-i18n="f3.t">Danh sách phát linh hoạt</h3>
+            <p data-i18n="f3.d">Chạm để thêm bài, chạm lần nữa để ưu tiên hát tiếp. Nhấn giữ để hát ngay. Cả nhóm cùng xếp hàng.</p>
+          </article>
+          <article class="feature reveal" style="--delay:.0s">
+            <div class="feature-icon">🎯</div>
+            <h3 data-i18n="f4.t">Chế độ “Chỉ karaoke”</h3>
+            <p data-i18n="f4.d">Bật bộ lọc để chỉ thấy các bản karaoke, chọn là hát được ngay. Tắt đi để xem mọi video.</p>
+          </article>
+          <article class="feature reveal" style="--delay:.1s">
+            <div class="feature-icon">📱</div>
+            <h3 data-i18n="f5.t">iPhone &amp; iPad</h3>
+            <p data-i18n="f5.d">Giao diện màn hình ngang, chữ lớn dễ nhìn trên iPad. Nút nổi có thể kéo tới bất kỳ đâu.</p>
+          </article>
+          <article class="feature reveal" style="--delay:.2s">
+            <div class="feature-icon">🔒</div>
+            <h3 data-i18n="f6.t">Không cần tài khoản</h3>
+            <p data-i18n="f6.d">Mở app là hát. Không đăng ký, không đăng nhập, cài đặt chỉ lưu trên máy của bạn.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW ================= -->
+    <section id="how" class="section" style="padding-top:20px">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="h.kicker">Cách dùng</p>
+          <h2 data-i18n="h.title">Từ lúc mở app đến điệp khúc chỉ vài giây</h2>
+        </div>
+        <div class="showcase">
+          <ol class="steps reveal from-left">
+            <li><div><h3 data-i18n="s1.t">Mở danh sách bài hát</h3><p data-i18n="s1.d">Chạm nút tròn màu trắng để hiện hoặc ẩn danh sách.</p></div></li>
+            <li><div><h3 data-i18n="s2.t">Tìm hoặc chọn gợi ý</h3><p data-i18n="s2.d">Bấm 🔍 để gõ, 🎤 để nói, hoặc ♪ để xem gợi ý.</p></div></li>
+            <li><div><h3 data-i18n="s3.t">Thêm vào danh sách phát</h3><p data-i18n="s3.d">Bài đầu tiên phát ngay, các bài sau tự động nối tiếp.</p></div></li>
+            <li><div><h3 data-i18n="s4.t">Hát lại hoặc chuyển bài</h3><p data-i18n="s4.d">↺ hát lại từ đầu, ⏭ sang bài tiếp theo.</p></div></li>
+          </ol>
+          <div class="device-wrap reveal from-right">
+            <div class="device" aria-label="Minh hoạ giao diện ứng dụng" role="img">
+              <div class="screen">
+                <div class="screen-stage">
+                  <div class="lyrics" aria-hidden="true">
+                    <span class="lyric-line">♪ La la la, hát cùng nhau nào<span class="fill">♪ La la la, hát cùng nhau nào</span></span>
+                    <span class="lyric-line">Đêm nay ta là ngôi sao ♪<span class="fill">Đêm nay ta là ngôi sao ♪</span></span>
+                  </div>
+                </div>
+                <div class="panel" aria-hidden="true">
+                  <div class="panel-title" data-i18n="mock.title">GỢI Ý CHO BẠN</div>
+                  <div class="song playing"><span class="thumb"></span><span class="meta"><b></b><s></s></span><span class="mini-eq" data-bars="3"></span></div>
+                  <div class="song"><span class="thumb" style="--c1:#ff9a6b;--c2:#7a2410"></span><span class="meta"><b style="width:80%"></b><s></s></span></div>
+                  <div class="song"><span class="thumb" style="--c1:#c86bff;--c2:#3a1066"></span><span class="meta"><b style="width:90%"></b><s></s></span></div>
+                  <div class="song"><span class="thumb" style="--c1:#6bc5ff;--c2:#103a66"></span><span class="meta"><b style="width:70%"></b><s></s></span></div>
+                  <div class="song"><span class="thumb" style="--c1:#ffd84d;--c2:#6b4a0f"></span><span class="meta"><b style="width:85%"></b><s></s></span></div>
+                </div>
+                <div class="fab" aria-hidden="true">♪</div>
+                <div class="controls" aria-hidden="true"><span>↺</span><span>⏭</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="section" style="padding-top:20px">
+      <div class="container stats">
+        <div class="stat reveal zoom" style="--delay:0s"><strong data-count="100" data-suffix="%">0%</strong><span data-i18n="st.1">Miễn phí</span></div>
+        <div class="stat reveal zoom" style="--delay:.1s"><strong data-count="0">0</strong><span data-i18n="st.2">Tài khoản cần tạo</span></div>
+        <div class="stat reveal zoom" style="--delay:.2s"><strong data-count="2">0</strong><span data-i18n="st.3">Ngôn ngữ: Việt &amp; Anh</span></div>
+        <div class="stat reveal zoom" style="--delay:.3s"><strong data-count="200" data-suffix="+">0</strong><span data-i18n="st.4">Quốc gia &amp; vùng lãnh thổ để chọn</span></div>
+      </div>
+    </section>
+
+    <!-- ================= PRIVACY ================= -->
+    <section id="privacy" class="section" style="padding-top:20px">
+      <div class="container">
+        <div class="privacy-card reveal">
+          <div class="shield" aria-hidden="true">🛡️</div>
+          <div>
+            <h3 data-i18n="p.t">Quyền riêng tư là mặc định</h3>
+            <p data-i18n="p.d">Chúng tôi không có máy chủ riêng và không thu thập thông tin cá nhân của bạn. Micro chỉ bật khi bạn bấm tìm bằng giọng nói.</p>
+            <ul>
+              <li data-i18n="p.l1">Không cần tài khoản</li>
+              <li data-i18n="p.l2">Cài đặt lưu trên máy</li>
+              <li data-i18n="p.l3">Không ghi âm giọng hát</li>
+            </ul>
+          </div>
+          <a class="btn btn-ghost" href="privacy.html" data-i18n="p.cta">Đọc chính sách</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section id="faq" class="section" style="padding-top:20px">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="q.kicker">Hỏi đáp</p>
+          <h2 data-i18n="q.title">Câu hỏi thường gặp</h2>
+        </div>
+        <div class="faq">
+          <details class="reveal"><summary data-i18n="q1.q">Tube Karaoke có miễn phí không?</summary><div class="answer" data-i18n="q1.a">Có. Ứng dụng miễn phí và có hiển thị quảng cáo khi mở ứng dụng. Quảng cáo không bao giờ xuất hiện khi bạn đang hát.</div></details>
+          <details class="reveal"><summary data-i18n="q2.q">Bài hát lấy từ đâu?</summary><div class="answer" data-i18n="q2.a">Ứng dụng tìm các video công khai trên YouTube và phát chúng bằng trình phát nhúng chính thức của YouTube. Video thuộc về chủ sở hữu của chúng; chúng tôi không tải xuống, lưu trữ hay chỉnh sửa nội dung.</div></details>
+          <details class="reveal"><summary data-i18n="q3.q">Ứng dụng có ghi âm giọng hát của tôi không?</summary><div class="answer" data-i18n="q3.a">Không. Micro chỉ được dùng trong vài giây khi bạn bấm 🎤 để tìm bài bằng giọng nói. Âm thanh được xử lý bởi dịch vụ nhận dạng giọng nói của Apple; chúng tôi không lưu lại.</div></details>
+          <details class="reveal"><summary data-i18n="q4.q">Vì sao một số video không phát được?</summary><div class="answer" data-i18n="q4.a">Một số chủ sở hữu tắt tính năng phát nhúng cho video của họ. Khi gặp video như vậy, ứng dụng tự động chuyển sang bài tiếp theo và không gợi ý lại video đó.</div></details>
+          <details class="reveal"><summary data-i18n="q5.q">Tôi có thể hát khi tắt màn hình không?</summary><div class="answer" data-i18n="q5.a">Không. Để tuân thủ điều khoản của YouTube, video chỉ phát khi ứng dụng đang mở trên màn hình.</div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section id="download" class="container">
+      <div class="cta reveal zoom">
+        <img src="assets/img/icon-512.png" alt="Tube Karaoke" width="92" height="92">
+        <h2 data-i18n="c.t">Sẵn sàng cho đêm nhạc tiếp theo?</h2>
+        <p data-i18n="c.d">Tube Karaoke sắp có mặt trên App Store cho iPhone và iPad.</p>
+        <a class="btn" id="store-link" href="#download">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.32-3.5zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.3-.56.64-1.05 1.67-.92 2.66.97.08 1.96-.49 2.56-1.2z"/></svg>
+          <span data-i18n="c.btn">Sắp ra mắt trên App Store</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <a class="brand" href="./"><img src="assets/img/icon-512.png" alt="" width="36" height="36"> Tube Karaoke</a>
+        <div class="footer-links">
+          <a href="privacy.html" data-i18n="ft.privacy">Chính sách quyền riêng tư</a>
+          <a href="terms.html" data-i18n="ft.terms">Điều khoản sử dụng</a>
+          <a href="support.html" data-i18n="ft.support">Hỗ trợ</a>
+        </div>
+      </div>
+      <p class="disclaimer" data-i18n="ft.disclaimer">Tube Karaoke là ứng dụng độc lập, không liên kết, không được tài trợ hay xác nhận bởi YouTube hoặc Google LLC. YouTube là nhãn hiệu của Google LLC. Video được phát bằng trình phát chính thức của YouTube và thuộc về chủ sở hữu tương ứng. App Store là nhãn hiệu dịch vụ của Apple Inc.</p>
+      <p class="disclaimer">© <span data-year>2026</span> Tube Karaoke.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n-home.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

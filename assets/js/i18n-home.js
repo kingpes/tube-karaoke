@@ -8,7 +8,6 @@ window.TK_I18N = {
     "nav.faq": "FAQ",
     "nav.cta": "Free on Android &amp; iOS",
     "nav.ctaShort": "Get it free",
-    "hero.badge": "Free on Android &amp; iOS",
     "hero.t1": "Grab the mic,",
     "hero.t2": "sing it loud!",
     "hero.lead": "Tube Karaoke turns your phone or tablet into a karaoke machine: say a song to find it, line up songs for the whole group and always have the next one ready.",

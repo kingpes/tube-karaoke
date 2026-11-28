@@ -182,6 +182,4 @@
     setInterval(function () { if (!paused) setActive((idx + 1) % steps.length); }, 2600);
   }
 
-  /* ---------- Footer year ---------- */
-  document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();

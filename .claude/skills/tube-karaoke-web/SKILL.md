@@ -66,13 +66,14 @@ Chi tiết, danh sách ngôn ngữ và cách thêm ngôn ngữ: `references/i18n
 - App hiện chỉ có giao diện vi/en; web quảng bá 30 thứ tiếng (đã báo người dùng).
 
 ## Deploy (GitHub Pages)
-Xem `references/deploy.md`. Máy này **không có `gh`**: người dùng tự tạo repo public trống `kingpesvn/tube-karaoke-web`, Claude add remote + push `main`, người dùng bật Pages (Settings › Pages › Deploy from branch › `main` / root).
+Xem `references/deploy.md`. **Đang chạy** ở `https://tube-karaoke.kingpes.net/` (tên miền riêng, file `CNAME`). Repo `github.com/kingpes/tube-karaoke`, remote tên **`tube-karaoke-web`** (không phải `origin`), nhánh `main`, thư mục gốc. Máy này không có `gh`. Người dùng có thể sửa trực tiếp trên GitHub (vd. CNAME) → luôn `git fetch tube-karaoke-web` + `git merge --ff-only` trước khi commit/push.
 
 ## Việc còn tồn (cập nhật khi xong)
-- [ ] `supportEmail` thật (đang `support@example.com`).
-- [ ] `googlePlayUrl` thật (đang đoán package `mobile.tube.karaoke`), `appStoreUrl` thật (đang `id0000000000`).
-- [ ] `siteUrl` đúng địa chỉ thật (đang `https://kingpesvn.github.io/tube-karaoke-web/`).
-- [ ] Tạo repo + deploy; gửi `sitemap.xml` lên Google Search Console.
-- [ ] App iOS: đổi `AppConfig.privacyURL` sang link trang chính sách (`?embed=1&lang=…`).
-- [ ] App: UMP consent (GDPR) trước khi phát hành — chính sách đã mô tả việc này.
+- [x] `supportEmail` = `support@kingpes.net` (20/12/2026, giống app iOS).
+- [x] `siteUrl` = `https://tube-karaoke.kingpes.net/` (20/12/2026).
+- [x] Deploy GitHub Pages + tên miền riêng (người dùng tự làm, 19/12/2026).
+- [x] App iOS: `AppConfig.privacyURL` = `https://tube-karaoke.kingpes.net/privacy.html` (chưa dùng `?embed=1&lang=` — có thể gợi ý).
+- [ ] `googlePlayUrl` thật (đang đoán package `mobile.tube.karaoke`), `appStoreUrl` thật (đang `id0000000000`) — app chưa lên store.
+- [ ] Gửi `sitemap.xml` lên Google Search Console.
+- [ ] App: UMP consent (GDPR) trước khi bật quảng cáo — chính sách đã mô tả việc này.
 - [ ] Người bản xứ duyệt bản dịch km, lo, my, mn, kk.

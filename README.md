@@ -1,6 +1,6 @@
 # Tube Karaoke — website
 
-Static site for the Tube Karaoke app (Android & iOS), hosted on GitHub Pages (branch `main`, folder `/`).
+Static site for the Tube Karaoke app (Android & iOS), hosted on GitHub Pages (branch `main`, folder `/`) at https://tube-karaoke.kingpes.net/ (custom domain, see `CNAME`).
 
 ## Pages
 - `index.html` (Vietnamese) and `<lang>/index.html` — landing page in 30 languages. **Generated, don't edit by hand.**

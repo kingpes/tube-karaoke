@@ -1,24 +1,22 @@
 # Deploy lên GitHub Pages
 
-Chỉ làm khi người dùng bảo. Máy này không có GitHub CLI (`gh`).
+Chỉ commit/push khi người dùng bảo. Máy này không có GitHub CLI (`gh`).
 
-## Lần đầu
-1. Người dùng tạo repo **public, trống** (không README) `tube-karaoke-web` trên tài khoản `kingpesvn`.
-2. Kiểm tra `config.js` › `siteUrl` khớp địa chỉ sẽ dùng (`https://kingpesvn.github.io/tube-karaoke-web/`), chạy `python3 build.py` + `check_seo.py`, commit.
-3. ```bash
-   git remote add origin https://github.com/kingpesvn/tube-karaoke-web.git
-   git push -u origin main
-   ```
-4. Người dùng bật Pages: repo › Settings › Pages › Source "Deploy from a branch" › `main` / `(root)` › Save. Vài phút sau trang chạy ở `siteUrl`.
-5. Mở thử `/`, `/en/`, `/privacy.html?lang=en`, `/sitemap.xml`.
+## Hiện trạng (20/12/2026)
+- Đang chạy ở **https://tube-karaoke.kingpes.net/** (tên miền riêng, file `CNAME` ở gốc — đừng xoá).
+- Repo: `https://github.com/kingpes/tube-karaoke.git`, remote tên **`tube-karaoke-web`**, nhánh `main`, Pages "Deploy from a branch" › `main` / `(root)`.
+- Người dùng có lúc sửa thẳng trên GitHub (vd. tạo CNAME) → trước khi commit/push:
+  ```bash
+  git fetch tube-karaoke-web && git merge --ff-only tube-karaoke-web/main
+  ```
 
-## Sau khi chạy
-- Google Search Console: thêm `siteUrl`, gửi `sitemap.xml`.
-- App iOS (`tube-karaoke-ios/TubeKaraoke/App/AppConfig.swift`): `privacyURL` → `<siteUrl>privacy.html?embed=1&lang=` + ngôn ngữ máy (`vi`/`en`), `supportEmail` → email thật. Bản Android tương tự.
-- App Store Connect / Google Play Console: Privacy Policy URL = `<siteUrl>privacy.html` (không `embed`), Support URL = `<siteUrl>support.html`, Marketing URL = `<siteUrl>`.
+## Mỗi lần cập nhật
+Sửa → `python3 build.py` → `check_seo.py` + chụp màn hình → commit → `git push tube-karaoke-web main` (khi được bảo). GitHub Pages tự cập nhật sau 1–2 phút. Kiểm tra: `curl -sI https://tube-karaoke.kingpes.net/` và `curl -s https://tube-karaoke.kingpes.net/config.js | grep supportEmail`.
 
-## Đổi tên miền riêng sau này
-Đổi `siteUrl`, chạy build, thêm file `CNAME` ở gốc với tên miền, cấu hình DNS theo hướng dẫn GitHub Pages.
+## Việc sau deploy
+- Google Search Console: thêm `https://tube-karaoke.kingpes.net/`, gửi `sitemap.xml`.
+- App iOS (`tube-karaoke-ios/TubeKaraoke/App/AppConfig.swift`): `privacyURL` đã trỏ `…/privacy.html`; có thể dùng `?embed=1&lang=vi|en` để ẩn khung web trong app. Bản Android tương tự.
+- App Store Connect / Google Play Console: Privacy Policy URL = `…/privacy.html`, Support URL = `…/support.html`, Marketing URL = `/`.
 
-## Lần sau
-Sửa → `python3 build.py` → kiểm tra → commit → `git push` (khi được bảo). GitHub Pages tự cập nhật.
+## Đổi tên miền
+Đổi `siteUrl` trong `config.js`, sửa `CNAME`, chạy build, cấu hình DNS theo hướng dẫn GitHub Pages, báo người dùng đổi URL trong app và store.

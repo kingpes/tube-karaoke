@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kingpesvn.github.io/tube-karaoke-web/sitemap.xml
+Sitemap: https://tube-karaoke.kingpes.net/sitemap.xml

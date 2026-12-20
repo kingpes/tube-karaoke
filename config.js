@@ -9,10 +9,10 @@
  */
 window.TK_CONFIG = {
   /** Public address of the website, ending with "/". Used for SEO (canonical, hreflang, sitemap) by build.py. */
-  siteUrl: "https://kingpesvn.github.io/tube-karaoke-web/",
+  siteUrl: "https://tube-karaoke.kingpes.net/",
 
   /** Contact email shown on Privacy, Terms and Support. */
-  supportEmail: "support@example.com",
+  supportEmail: "support@kingpes.net",
 
   /** Google Play listing (Android). */
   googlePlayUrl: "https://play.google.com/store/apps/details?id=mobile.tube.karaoke",

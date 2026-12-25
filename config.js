@@ -18,7 +18,7 @@ window.TK_CONFIG = {
   googlePlayUrl: "https://play.google.com/store/apps/details?id=mobile.tube.karaoke",
 
   /** App Store listing (iPhone / iPad). */
-  appStoreUrl: "https://apps.apple.com/app/id0000000000",
+  appStoreUrl: "https://apps.apple.com/app/kingpes-tubekaraoke/id6849552177",
 };
 
 (function () {

@@ -33,6 +33,7 @@ Người dùng: nói tiếng Việt, câu ngắn. Trả lời tiếng Việt.
 | `assets/js/main.js` | Animation, menu, đếm số, menu ngôn ngữ. Nút VI/EN cũ chỉ chạy khi trang có `.lang-btn` |
 | `assets/img/` | `icon-512.png` (icon app), `background.jpg`, `favicon.png`, `apple-touch-icon.png`, `badges/` |
 | `.nojekyll` | Để GitHub Pages không chạy Jekyll |
+| `app-ads.txt` | Xác minh app AdMob (dùng chung Android + iOS). Viết tay, `build.py` không đụng tới |
 
 ## Trang pháp lý
 - Tham số: `?lang=vi|en` (không có → theo lựa chọn trước `localStorage tk-lang`, rồi theo ngôn ngữ máy); `?embed=1` khi mở trong app (logo không bấm được, ẩn link về website).
@@ -74,6 +75,7 @@ Xem `references/deploy.md`. **Đang chạy** ở `https://tube-karaoke.kingpes.n
 - [x] Deploy GitHub Pages + tên miền riêng (người dùng tự làm, 19/12/2026).
 - [x] App iOS: `AppConfig.privacyURL` = `https://tube-karaoke.kingpes.net/privacy.html` (chưa dùng `?embed=1&lang=` — có thể gợi ý).
 - [ ] `googlePlayUrl` thật (đang đoán package `mobile.tube.karaoke`), `appStoreUrl` thật (đang `id0000000000`) — app chưa lên store.
+- [ ] `app-ads.txt`: thay `pub-XXXXXXXXXXXXXXXX` bằng Publisher ID AdMob thật (tạo 30/12/2026).
 - [ ] Gửi `sitemap.xml` lên Google Search Console.
 - [ ] App: UMP consent (GDPR) trước khi bật quảng cáo — chính sách đã mô tả việc này.
 - [ ] Người bản xứ duyệt bản dịch km, lo, my, mn, kk.
